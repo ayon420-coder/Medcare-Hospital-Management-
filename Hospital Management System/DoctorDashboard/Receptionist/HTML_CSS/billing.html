@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Billing &amp; Payment - Hospital Management System</title>
+    <link rel="stylesheet" href="billing.css">
+</head>
+
+<body>
+
+    <div class="sidebar">
+
+        <h2 class="logo">HMS Reception</h2>
+
+        <ul class="navigation">
+            <li>
+                <a href="dashboard.html">Dashboard</a>
+            </li>
+            <li>
+                <a href="patient-registration.html">Patient Registration</a>
+            </li>
+            <li>
+                <a href="patient-records.html">Patient Records</a>
+            </li>
+            <li>
+                <a href="appointments.html">Appointments</a>
+            </li>
+            <li>
+                <a href="billing.html" class="active">Billing &amp; Payment</a>
+            </li>
+            <li>
+                <a href="patient-guidance.html">Patient Guidance</a>
+            </li>
+        </ul>
+
+    </div>
+
+    <div class="main-content">
+
+        <h1 class="page-title">Billing &amp; Payment</h1>
+        <p class="welcome-message">
+            Calculate patient charges, generate invoices, and print payment receipts.
+        </p>
+
+        <div class="billing-section">
+
+            <h2>Create Patient Bill</h2>
+
+            <form id="billingForm" class="billing-form">
+
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label for="patientId">Patient ID</label>
+                        <input
+                            type="text"
+                            id="patientId"
+                            name="patientId"
+                            placeholder="e.g. PAT-1001"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="patientName">Patient Name</label>
+                        <input
+                            type="text"
+                            id="patientName"
+                            name="patientName"
+                            placeholder="Enter patient name"
+                            required
+                        >
+                    </div>
+
+                </div>
+
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label for="consultationFee">Consultation Fee ($)</label>
+                        <input
+                            type="number"
+                            id="consultationFee"
+                            name="consultationFee"
+                            placeholder="0.00"
+                            min="0"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="testCharges">Test Charges ($)</label>
+                        <input
+                            type="number"
+                            id="testCharges"
+                            name="testCharges"
+                            placeholder="0.00"
+                            min="0"
+                            required
+                        >
+                    </div>
+
+                </div>
+
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label for="otherCharges">Other Service Charges ($)</label>
+                        <input
+                            type="number"
+                            id="otherCharges"
+                            name="otherCharges"
+                            placeholder="0.00"
+                            min="0"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="totalAmount">Total Amount ($)</label>
+                        <input
+                            type="number"
+                            id="totalAmount"
+                            name="totalAmount"
+                            placeholder="0.00"
+                            readonly
+                        >
+                    </div>
+
+                </div>
+
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label for="paymentMethod">Payment Method</label>
+                        <select id="paymentMethod" name="paymentMethod" required>
+                            <option value="">Select Payment Method</option>
+                            <option value="Cash">Cash</option>
+                            <option value="Card">Debit / Credit Card</option>
+                            <option value="Mobile Banking">Mobile Banking</option>
+                            <option value="Bank Transfer">Bank Transfer</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="paymentStatus">Payment Status</label>
+                        <select id="paymentStatus" name="paymentStatus" required>
+                            <option value="">Select Payment Status</option>
+                            <option value="Paid">Paid</option>
+                            <option value="Pending">Pending</option>
+                            <option value="Partial">Partial</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <div class="form-buttons">
+                    <button type="submit" class="btn-generate">Generate Invoice</button>
+                    <button type="button" class="btn-print">Print Receipt</button>
+                    <button type="reset" class="btn-clear">Clear Form</button>
+                </div>
+
+            </form>
+
+        </div>
+
+        <div class="billing-section">
+
+            <h2>Recent Invoices</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Invoice ID</th>
+                        <th>Patient ID</th>
+                        <th>Patient Name</th>
+                        <th>Total Amount</th>
+                        <th>Payment Method</th>
+                        <th>Payment Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>INV-301</td>
+                        <td>PAT-1001</td>
+                        <td>Rahim Uddin</td>
+                        <td>$180.00</td>
+                        <td>Cash</td>
+                        <td>
+                            <span class="status paid">Paid</span>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>INV-302</td>
+                        <td>PAT-1002</td>
+                        <td>Nusrat Jahan</td>
+                        <td>$120.00</td>
+                        <td>Card</td>
+                        <td>
+                            <span class="status paid">Paid</span>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>INV-303</td>
+                        <td>PAT-1003</td>
+                        <td>Tanvir Ahmed</td>
+                        <td>$250.00</td>
+                        <td>Mobile Banking</td>
+                        <td>
+                            <span class="status pending">Pending</span>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>INV-304</td>
+                        <td>PAT-1004</td>
+                        <td>Sadia Afrin</td>
+                        <td>$95.00</td>
+                        <td>Cash</td>
+                        <td>
+                            <span class="status partial">Partial</span>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </div>
+
+    </div>
+
+    <script src="../JavaScript/billing.js"></script>
+
+</body>
+
+</html>

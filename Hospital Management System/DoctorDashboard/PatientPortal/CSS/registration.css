@@ -1,0 +1,18 @@
+/* REGISTRATION PAGE */
+.registration-card {
+    max-width: 560px;
+}
+
+.registration-card .terms-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 9px;
+    margin: 5px 0 15px;
+    color: #64748b;
+    font-size: 13px;
+}
+
+.registration-card .terms-row input {
+    width: auto;
+    margin-top: 3px;
+}

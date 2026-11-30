@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Appointment Management - Hospital Management System</title>
+    <link rel="stylesheet" href="appointment-manage.css">
+</head>
+
+<body>
+
+    <div class="sidebar">
+
+        <h2 class="logo">HMS Reception</h2>
+
+        <ul class="navigation">
+            <li>
+                <a href="dashboard.html">Dashboard</a>
+            </li>
+            <li>
+                <a href="patient-registration.html">Patient Registration</a>
+            </li>
+            <li>
+                <a href="patient-records.html">Patient Records</a>
+            </li>
+            <li>
+                <a href="appointments.html" class="active">Appointments</a>
+            </li>
+            <li>
+                <a href="billing.html">Billing &amp; Payment</a>
+            </li>
+            <li>
+                <a href="patient-guidance.html">Patient Guidance</a>
+            </li>
+        </ul>
+
+    </div>
+
+    <div class="main-content">
+
+        <h1 class="page-title">Appointment Management</h1>
+        <p class="welcome-message">
+            Book new patient appointments and manage scheduled appointments.
+        </p>
+
+        <div class="appointment-section">
+
+            <h2>Book New Appointment</h2>
+
+            <form id="appointmentForm" class="appointment-form">
+
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label for="patientId">Patient ID</label>
+                        <input
+                            type="text"
+                            id="patientId"
+                            name="patientId"
+                            placeholder="e.g. PAT-1001"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="patientName">Patient Name</label>
+                        <input
+                            type="text"
+                            id="patientName"
+                            name="patientName"
+                            placeholder="Enter patient name"
+                            required
+                        >
+                    </div>
+
+                </div>
+
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label for="department">Select Department</label>
+                        <select id="department" name="department" required>
+                            <option value="">Select Department</option>
+                            <option value="Cardiology">Cardiology</option>
+                            <option value="General Medicine">General Medicine</option>
+                            <option value="Orthopedics">Orthopedics</option>
+                            <option value="Pediatrics">Pediatrics</option>
+                            <option value="Neurology">Neurology</option>
+                            <option value="Dermatology">Dermatology</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="doctor">Select Doctor</label>
+                        <select id="doctor" name="doctor" required>
+                            <option value="">Select Doctor</option>
+                            <option value="Dr. Kamrul Hasan">Dr. Kamrul Hasan (Cardiology)</option>
+                            <option value="Dr. Farhana Rahman">Dr. Farhana Rahman (General Medicine)</option>
+                            <option value="Dr. Mahmudul Islam">Dr. Mahmudul Islam (Orthopedics)</option>
+                            <option value="Dr. Nasreen Akter">Dr. Nasreen Akter (Pediatrics)</option>
+                            <option value="Dr. Shafiqul Alam">Dr. Shafiqul Alam (Neurology)</option>
+                            <option value="Dr. Taslima Begum">Dr. Taslima Begum (Dermatology)</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label for="appointmentDate">Appointment Date</label>
+                        <input
+                            type="date"
+                            id="appointmentDate"
+                            name="appointmentDate"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="appointmentTime">Appointment Time</label>
+                        <input
+                            type="time"
+                            id="appointmentTime"
+                            name="appointmentTime"
+                            required
+                        >
+                    </div>
+
+                </div>
+
+                <div class="form-buttons">
+                    <button type="submit" class="btn-book">Book Appointment</button>
+                    <button type="reset" class="btn-clear">Clear Form</button>
+                </div>
+
+            </form>
+
+        </div>
+
+        <div class="appointment-section">
+
+            <h2>Appointment List</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Appointment ID</th>
+                        <th>Patient ID</th>
+                        <th>Patient Name</th>
+                        <th>Department</th>
+                        <th>Doctor</th>
+                        <th>Date</th>
+                        <th>Time</th>
+                        <th>Status</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>APT-201</td>
+                        <td>PAT-1001</td>
+                        <td>Rahim Uddin</td>
+                        <td>Cardiology</td>
+                        <td>Dr. Kamrul Hasan</td>
+                        <td>2026-11-25</td>
+                        <td>09:30 AM</td>
+                        <td>
+                            <span class="status confirmed">Confirmed</span>
+                        </td>
+                        <td>
+                            <button type="button" class="btn-reschedule">Reschedule</button>
+                            <button type="button" class="btn-cancel">Cancel</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>APT-202</td>
+                        <td>PAT-1002</td>
+                        <td>Nusrat Jahan</td>
+                        <td>General Medicine</td>
+                        <td>Dr. Farhana Rahman</td>
+                        <td>2026-11-25</td>
+                        <td>10:15 AM</td>
+                        <td>
+                            <span class="status pending">Pending</span>
+                        </td>
+                        <td>
+                            <button type="button" class="btn-reschedule">Reschedule</button>
+                            <button type="button" class="btn-cancel">Cancel</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>APT-203</td>
+                        <td>PAT-1003</td>
+                        <td>Tanvir Ahmed</td>
+                        <td>Orthopedics</td>
+                        <td>Dr. Mahmudul Islam</td>
+                        <td>2026-11-25</td>
+                        <td>11:00 AM</td>
+                        <td>
+                            <span class="status completed">Completed</span>
+                        </td>
+                        <td>
+                            <button type="button" class="btn-reschedule">Reschedule</button>
+                            <button type="button" class="btn-cancel">Cancel</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>APT-204</td>
+                        <td>PAT-1004</td>
+                        <td>Sadia Afrin</td>
+                        <td>Pediatrics</td>
+                        <td>Dr. Nasreen Akter</td>
+                        <td>2026-11-26</td>
+                        <td>11:45 AM</td>
+                        <td>
+                            <span class="status confirmed">Confirmed</span>
+                        </td>
+                        <td>
+                            <button type="button" class="btn-reschedule">Reschedule</button>
+                            <button type="button" class="btn-cancel">Cancel</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>APT-205</td>
+                        <td>PAT-1005</td>
+                        <td>Imran Hossain</td>
+                        <td>Neurology</td>
+                        <td>Dr. Shafiqul Alam</td>
+                        <td>2026-11-26</td>
+                        <td>12:30 PM</td>
+                        <td>
+                            <span class="status cancelled">Cancelled</span>
+                        </td>
+                        <td>
+                            <button type="button" class="btn-reschedule">Reschedule</button>
+                            <button type="button" class="btn-cancel">Cancel</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </div>
+
+    </div>
+
+    <script src="../JavaScript/appointments.js"></script>
+
+</body>
+
+</html>

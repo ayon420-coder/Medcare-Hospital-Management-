@@ -1,0 +1,163 @@
+/* =========================
+   MEDICAL HISTORY PAGE
+========================= */
+
+.history-section {
+    padding: 30px;
+}
+
+.history-section h2 {
+    font-size: 22px;
+    color: #172b4d;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+/* Patient Selection */
+
+.history-section .section-toolbar {
+    background-color: #f8fafc;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+}
+
+.history-section .section-toolbar label {
+    font-size: 14px;
+    font-weight: bold;
+    color: #334155;
+}
+
+.history-section .section-toolbar select {
+    flex: 1;
+    min-width: 200px;
+}
+
+/* Medical Record Form */
+
+.history-section .data-form {
+    max-width: 750px;
+    padding: 22px;
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    margin: 25px 0 35px;
+}
+
+.history-section .data-form h3 {
+    font-size: 18px;
+    color: #172b4d;
+    margin-bottom: 15px;
+}
+
+.history-section .data-form input,
+.history-section .data-form textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+    outline: none;
+    background-color: white;
+}
+
+.history-section .data-form textarea {
+    resize: vertical;
+}
+
+.history-section .data-form input:focus,
+.history-section .data-form textarea:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.history-section .data-form button {
+    margin-top: 22px;
+    padding: 12px 25px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.history-section .data-form button:hover {
+    background-color: #172b4d;
+}
+
+/* Medical History Records */
+
+#history-list {
+    margin-top: 30px;
+}
+
+#history-list h3 {
+    color: #172b4d;
+    font-size: 19px;
+    margin-bottom: 20px;
+}
+
+.history-section #history-list .details-card {
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-left: 4px solid #2563eb;
+    border-radius: 9px;
+    padding: 22px;
+    margin-bottom: 18px;
+    transition: 0.3s;
+}
+
+.history-section #history-list .details-card:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.history-section #history-list .details-card h3 {
+    font-size: 17px;
+    color: #2563eb;
+    margin-bottom: 12px;
+}
+
+.history-section #history-list .details-card p {
+    font-size: 14px;
+    color: #475569;
+    line-height: 1.9;
+}
+
+@media screen and (max-width: 600px) {
+    .history-section .data-form {
+        padding: 15px;
+    }
+
+    .history-section .data-form button {
+        width: 100%;
+    }
+
+    .history-section .section-toolbar {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .history-section .section-toolbar select {
+        width: 100%;
+    }
+}
+
+
+/* DELETE MEDICAL HISTORY BUTTON */
+#history-list .details-card button[data-delete-history] {
+    margin-top: 12px;
+    padding: 10px 18px;
+    background-color: #b91c1c;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#history-list .details-card button[data-delete-history]:hover {
+    background-color: #7f1d1d;
+}

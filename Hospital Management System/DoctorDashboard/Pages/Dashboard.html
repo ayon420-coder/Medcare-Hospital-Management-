@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="../CSS/dashboard.css">
+    <link rel="stylesheet" href="../CSS/common.css">
+    <script src="../JS/data.js"></script>
+    <script src="../JS/common.js"></script>
+    <script src="../JS/dashboard.js"></script>
+    <title>Doctor Dashboard</title>
+    <link rel="icon"
+      type="image/png"
+      href="../img/icon.png">
+</head>
+<body>
+
+    <!-- Left Sidebar -->
+    <div class="sidebar" id="sidebar">
+        <img src="../img/Logo.png"
+         alt="MEDCARE Logo"
+         class="logo-image">
+
+        <!-- <h2 class="logo">MEDCARE</h2> -->
+
+        <ul class="navigation" id="navigation">
+
+            <li class="nav-item">
+                <a href="DashBoard.html" class="nav-link">
+                    Dashboard
+                </a>
+            </li>
+
+            <li class="nav-item">
+                <a href="Appointment.html" class="nav-link">
+                    Appointments
+                </a>
+            </li>
+
+            <li class="nav-item">
+                <a href="Patient.html" class="nav-link">
+                    Patients
+                </a>
+            </li>
+
+            <li class="nav-item">
+                <a href="MedicalHistory.html" class="nav-link">
+                    Medical History
+                </a>
+            </li>
+
+            <li class="nav-item">
+                <a href="Prescription.html" class="nav-link">
+                    Prescriptions
+                </a>
+            </li>
+
+            <li class="nav-item">
+                <a href="Profile.html" class="nav-link">
+                    Doctor Profile
+                </a>
+            </li>
+            <li class="nav-item">
+                <a href="Login.html" onclick="return logout()">Logout</a>
+            </li>
+
+        </ul>
+
+    </div>
+
+
+    <!-- Main Content -->
+    <div class="main-content" id="main-content">
+
+        <h1 class="page-title">Doctor Dashboard</h1>
+
+        <p class="welcome-message">
+            Welcome, Doctor!
+        </p>
+
+        <div class="dashboard-overview" id="dashboard-overview">
+
+            <div class="stat-card" id="total-patients">
+                <h3>Total Patients</h3>
+                <p>250</p>
+            </div>
+
+            <div class="stat-card" id="today-appointments">
+                <h3>Today's Appointments</h3>
+                <p>18</p>
+            </div>
+
+            <div class="stat-card" id="completed-appointments">
+                <h3>Completed</h3>
+                <p>12</p>
+            </div>
+
+            <div class="stat-card" id="pending-appointments">
+                <h3>Pending</h3>
+                <p>6</p>
+            </div>
+
+        </div>
+
+        <div class="recent-appointments" id="recent-appointments">
+
+            <h2>Today's Appointments</h2>
+
+            <p>Appointment information will appear here.</p>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

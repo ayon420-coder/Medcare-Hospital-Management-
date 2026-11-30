@@ -1,0 +1,126 @@
+/* =========================
+   PRESCRIPTION MANAGEMENT PAGE
+========================= */
+
+.prescription-section {
+    padding: 30px;
+}
+
+.prescription-section h2 {
+    font-size: 22px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+/* Prescription Form */
+
+.prescription-section .data-form {
+    max-width: 750px;
+    margin-bottom: 35px;
+}
+
+.prescription-section .data-form input,
+.prescription-section .data-form select,
+.prescription-section .data-form textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+    outline: none;
+    background-color: white;
+}
+
+.prescription-section .data-form textarea {
+    resize: vertical;
+}
+
+.prescription-section .data-form input:focus,
+.prescription-section .data-form select:focus,
+.prescription-section .data-form textarea:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.prescription-section .data-form button {
+    margin-top: 22px;
+    padding: 12px 25px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.prescription-section .data-form button:hover {
+    background-color: #172b4d;
+}
+
+/* Saved Prescription Cards */
+
+#prescription-list {
+    margin-top: 35px;
+}
+
+#prescription-list h2 {
+    margin-bottom: 20px;
+}
+
+.prescription-section #prescription-list .details-card {
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-left: 4px solid #2563eb;
+    padding: 22px;
+    border-radius: 9px;
+    margin-bottom: 18px;
+}
+
+.prescription-section #prescription-list .details-card h3 {
+    color: #172b4d;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.prescription-section #prescription-list .details-card p {
+    color: #475569;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* Print Button */
+
+.prescription-section #prescription-list .details-card button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    background-color: #16a34a;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.prescription-section #prescription-list .details-card button:hover {
+    background-color: #15803d;
+}
+
+@media screen and (max-width: 600px) {
+    .prescription-section .data-form button {
+        width: 100%;
+    }
+}
+
+
+/* DELETE PRESCRIPTION BUTTON */
+#prescription-list .details-card button[data-delete-prescription] {
+    margin-left: 8px;
+    background-color: #b91c1c;
+}
+
+#prescription-list .details-card button[data-delete-prescription]:hover {
+    background-color: #7f1d1d;
+}

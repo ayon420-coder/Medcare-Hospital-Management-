@@ -1,0 +1,191 @@
+/* =========================
+   PATIENT MANAGEMENT PAGE
+========================= */
+
+.patient-section {
+    padding: 30px;
+}
+
+.patient-section h2 {
+    font-size: 22px;
+    color: #172b4d;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+/* Patient Registration Form */
+
+.patient-section .data-form {
+    max-width: 750px;
+    padding: 22px;
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    margin: 25px 0 30px;
+}
+
+.patient-section .data-form h3 {
+    color: #172b4d;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.patient-section .data-form input,
+.patient-section .data-form select {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    font-size: 14px;
+    outline: none;
+    background-color: white;
+}
+
+.patient-section .data-form input:focus,
+.patient-section .data-form select:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.patient-section .data-form button {
+    margin-top: 22px;
+    padding: 12px 25px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.patient-section .data-form button:hover {
+    background-color: #172b4d;
+}
+
+/* Patient Search */
+
+.patient-section .section-toolbar {
+    margin: 25px 0;
+}
+
+#patient-search {
+    width: 100%;
+    max-width: 450px;
+    padding: 12px 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    font-size: 14px;
+    outline: none;
+}
+
+#patient-search:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+/* Patient Table */
+
+#patient-table {
+    width: 100%;
+    margin-top: 20px;
+}
+
+#patient-table table {
+    min-width: 650px;
+}
+
+#patient-table th {
+    background-color: #172b4d;
+    color: white;
+    font-size: 14px;
+    padding: 15px;
+}
+
+#patient-table td {
+    font-size: 14px;
+    color: #475569;
+    padding: 15px;
+}
+
+#patient-table tr:hover {
+    background-color: #f8fafc;
+}
+
+#patient-table button {
+    padding: 8px 16px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#patient-table button:hover {
+    background-color: #172b4d;
+}
+
+/* Patient Details */
+
+#patient-details {
+    margin-top: 30px;
+}
+
+#patient-details .details-card {
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-left: 4px solid #2563eb;
+    padding: 25px;
+    border-radius: 9px;
+    max-width: 750px;
+}
+
+#patient-details .details-card h3 {
+    color: #172b4d;
+    font-size: 19px;
+    margin-bottom: 18px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+#patient-details .details-card p {
+    font-size: 14px;
+    color: #475569;
+    line-height: 2;
+}
+
+#patient-details .details-card strong {
+    color: #172b4d;
+}
+
+@media screen and (max-width: 600px) {
+    .patient-section .data-form {
+        padding: 15px;
+    }
+
+    .patient-section .data-form button {
+        width: 100%;
+    }
+
+    #patient-search {
+        max-width: 100%;
+    }
+
+    #patient-details .details-card {
+        padding: 18px;
+    }
+}
+
+
+/* DELETE PATIENT BUTTON */
+#patient-table button[data-delete-patient] {
+    background-color: #b91c1c;
+    margin-left: 6px;
+}
+
+#patient-table button[data-delete-patient]:hover {
+    background-color: #7f1d1d;
+}

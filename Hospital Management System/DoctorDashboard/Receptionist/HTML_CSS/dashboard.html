@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Receptionist Dashboard - Hospital Management System</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body>
+
+    <div class="sidebar">
+
+        <h2 class="logo">HMS Reception</h2>
+
+        <ul class="navigation">
+            <li>
+                <a href="dashboard.html" class="active">Dashboard</a>
+            </li>
+            <li>
+                <a href="patient-registration.html">Patient Registration</a>
+            </li>
+            <li>
+                <a href="patient-records.html">Patient Records</a>
+            </li>
+            <li>
+                <a href="appointments.html">Appointments</a>
+            </li>
+            <li>
+                <a href="billing.html">Billing &amp; Payment</a>
+            </li>
+            <li>
+                <a href="patient-guidance.html">Patient Guidance</a>
+            </li>
+        </ul>
+
+    </div>
+
+    <div class="main-content">
+
+        <h1 class="page-title">Receptionist Dashboard</h1>
+        <p class="welcome-message">
+            Welcome back, Receptionist! Here is today's summary of hospital reception activities.
+        </p>
+
+        <div class="dashboard-overview">
+
+            <div class="stat-card">
+                <h3>Total Patients</h3>
+                <p>1,245</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Today's Appointments</h3>
+                <p>38</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Today's Payment Collection</h3>
+                <p>$4,850</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Waiting Patients</h3>
+                <p>12</p>
+            </div>
+
+        </div>
+
+        <div class="quick-actions-section">
+
+            <h2>Quick Actions</h2>
+
+            <div class="quick-actions-buttons">
+                <a href="patient-registration.html" class="action-btn primary-btn">
+                    + Register New Patient
+                </a>
+                <a href="appointments.html" class="action-btn secondary-btn">
+                    Book Appointment
+                </a>
+                <a href="patient-records.html" class="action-btn secondary-btn">
+                    Search Patient Records
+                </a>
+                <a href="billing.html" class="action-btn secondary-btn">
+                    Create Bill / Invoice
+                </a>
+                <a href="patient-guidance.html" class="action-btn secondary-btn">
+                    Hospital Floor Guide
+                </a>
+            </div>
+
+        </div>
+
+        <div class="recent-appointments">
+
+            <h2>Recent Appointments</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Appointment ID</th>
+                        <th>Patient Name</th>
+                        <th>Department</th>
+                        <th>Doctor</th>
+                        <th>Time</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>APT-201</td>
+                        <td>Rahim Uddin</td>
+                        <td>Cardiology</td>
+                        <td>Dr. Kamrul Hasan</td>
+                        <td>09:30 AM</td>
+                        <td>
+                            <span class="status confirmed">Confirmed</span>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>APT-202</td>
+                        <td>Nusrat Jahan</td>
+                        <td>General Medicine</td>
+                        <td>Dr. Farhana Rahman</td>
+                        <td>10:15 AM</td>
+                        <td>
+                            <span class="status waiting">Waiting</span>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>APT-203</td>
+                        <td>Tanvir Ahmed</td>
+                        <td>Orthopedics</td>
+                        <td>Dr. Mahmudul Islam</td>
+                        <td>11:00 AM</td>
+                        <td>
+                            <span class="status completed">Completed</span>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>APT-204</td>
+                        <td>Sadia Afrin</td>
+                        <td>Pediatrics</td>
+                        <td>Dr. Nasreen Akter</td>
+                        <td>11:45 AM</td>
+                        <td>
+                            <span class="status confirmed">Confirmed</span>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>APT-205</td>
+                        <td>Imran Hossain</td>
+                        <td>Neurology</td>
+                        <td>Dr. Shafiqul Alam</td>
+                        <td>12:30 PM</td>
+                        <td>
+                            <span class="status cancelled">Cancelled</span>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>

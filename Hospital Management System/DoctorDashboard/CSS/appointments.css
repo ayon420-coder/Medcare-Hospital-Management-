@@ -1,0 +1,171 @@
+/* =========================
+   APPOINTMENT MANAGEMENT PAGE
+========================= */
+
+.appointment-section {
+    padding: 30px;
+}
+
+.appointment-section h2 {
+    font-size: 22px;
+    color: #172b4d;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+/* Appointment Form */
+
+.appointment-section .data-form {
+    max-width: 750px;
+    background-color: #f8fafc;
+    padding: 22px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    border: 1px solid #e2e8f0;
+}
+
+.appointment-section .data-form h3 {
+    color: #172b4d;
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+.appointment-section .data-form input,
+.appointment-section .data-form select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    font-size: 14px;
+    outline: none;
+    background-color: white;
+}
+
+.appointment-section .data-form input:focus,
+.appointment-section .data-form select:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.appointment-section .data-form button {
+    margin-top: 22px;
+    padding: 12px 25px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.appointment-section .data-form button:hover {
+    background-color: #172b4d;
+}
+
+/* Search and Filter */
+
+.section-toolbar {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    margin: 25px 0;
+    flex-wrap: wrap;
+}
+
+.section-toolbar input,
+.section-toolbar select {
+    padding: 12px 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    font-size: 14px;
+    outline: none;
+    background-color: white;
+}
+
+.section-toolbar input {
+    flex: 1;
+    min-width: 200px;
+}
+
+.section-toolbar select {
+    min-width: 160px;
+}
+
+.section-toolbar input:focus,
+.section-toolbar select:focus {
+    border-color: #2563eb;
+}
+
+/* Appointment Table */
+
+#appointment-table table {
+    min-width: 750px;
+}
+
+#appointment-table th {
+    background-color: #172b4d;
+    color: white;
+    font-size: 14px;
+}
+
+#appointment-table td {
+    font-size: 14px;
+    color: #475569;
+}
+
+#appointment-table tr:hover {
+    background-color: #f8fafc;
+}
+
+/* Appointment Action Buttons */
+
+#appointment-table button {
+    padding: 8px 12px;
+    margin: 3px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-size: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#appointment-table button[data-action="confirm"] {
+    background-color: #2563eb;
+}
+
+#appointment-table button[data-action="complete"] {
+    background-color: #16a34a;
+}
+
+#appointment-table button[data-action="cancel"] {
+    background-color: #dc2626;
+}
+
+#appointment-table button:hover {
+    opacity: 0.8;
+}
+
+@media screen and (max-width: 600px) {
+    .appointment-section .data-form {
+        padding: 15px;
+    }
+
+    .section-toolbar {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .section-toolbar input,
+    .section-toolbar select {
+        width: 100%;
+    }
+}
+
+
+/* DELETE APPOINTMENT BUTTON */
+#appointment-table button[data-action="delete"] {
+    background-color: #b91c1c;
+}
