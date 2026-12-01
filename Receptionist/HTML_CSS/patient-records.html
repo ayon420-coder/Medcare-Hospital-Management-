@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patient Records - Hospital Management System</title>
+    <link rel="stylesheet" href="patient-manage.css">
+</head>
+
+<body>
+
+    <div class="sidebar">
+
+        <h2 class="logo">HMS Reception</h2>
+
+        <ul class="navigation">
+            <li>
+                <a href="dashboard.html">Dashboard</a>
+            </li>
+            <li>
+                <a href="patient-registration.html">Patient Registration</a>
+            </li>
+            <li>
+                <a href="patient-records.html" class="active">Patient Records</a>
+            </li>
+            <li>
+                <a href="appointments.html">Appointments</a>
+            </li>
+            <li>
+                <a href="billing.html">Billing &amp; Payment</a>
+            </li>
+            <li>
+                <a href="patient-guidance.html">Patient Guidance</a>
+            </li>
+        </ul>
+
+    </div>
+
+    <div class="main-content">
+
+        <h1 class="page-title">Patient Records</h1>
+        <p class="welcome-message">
+            Search, view, and manage registered patient information.
+        </p>
+
+        <div class="patient-section">
+
+            <h2>Search Patient</h2>
+
+            <form class="search-form">
+
+                <div class="search-group">
+                    <label for="searchById">Search by Patient ID</label>
+                    <input
+                        type="text"
+                        id="searchById"
+                        name="searchById"
+                        placeholder="e.g. PAT-1001"
+                    >
+                </div>
+
+                <div class="search-group">
+                    <label for="searchByName">Search by Name</label>
+                    <input
+                        type="text"
+                        id="searchByName"
+                        name="searchByName"
+                        placeholder="Enter patient name"
+                    >
+                </div>
+
+                <div class="search-buttons">
+                    <button type="button" class="btn-search">Search</button>
+                    <button type="reset" class="btn-reset">Reset</button>
+                </div>
+
+            </form>
+
+        </div>
+
+        <div class="patient-section">
+
+            <h2>Patient Information List</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Patient ID</th>
+                        <th>Patient Name</th>
+                        <th>Age</th>
+                        <th>Gender</th>
+                        <th>Phone Number</th>
+                        <th>Blood Group</th>
+                        <th>Registration Date</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>PAT-1001</td>
+                        <td>Rahim Uddin</td>
+                        <td>42</td>
+                        <td>Male</td>
+                        <td>01711223344</td>
+                        <td>B+</td>
+                        <td>2026-11-20</td>
+                        <td>
+                            <button type="button" class="btn-view">View Details</button>
+                            <button type="button" class="btn-edit">Edit</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>PAT-1002</td>
+                        <td>Nusrat Jahan</td>
+                        <td>29</td>
+                        <td>Female</td>
+                        <td>01822334455</td>
+                        <td>O+</td>
+                        <td>2026-11-21</td>
+                        <td>
+                            <button type="button" class="btn-view">View Details</button>
+                            <button type="button" class="btn-edit">Edit</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>PAT-1003</td>
+                        <td>Tanvir Ahmed</td>
+                        <td>35</td>
+                        <td>Male</td>
+                        <td>01933445566</td>
+                        <td>A+</td>
+                        <td>2026-11-22</td>
+                        <td>
+                            <button type="button" class="btn-view">View Details</button>
+                            <button type="button" class="btn-edit">Edit</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>PAT-1004</td>
+                        <td>Sadia Afrin</td>
+                        <td>8</td>
+                        <td>Female</td>
+                        <td>01644556677</td>
+                        <td>AB+</td>
+                        <td>2026-11-24</td>
+                        <td>
+                            <button type="button" class="btn-view">View Details</button>
+                            <button type="button" class="btn-edit">Edit</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>PAT-1005</td>
+                        <td>Imran Hossain</td>
+                        <td>51</td>
+                        <td>Male</td>
+                        <td>01555667788</td>
+                        <td>O-</td>
+                        <td>2026-11-25</td>
+                        <td>
+                            <button type="button" class="btn-view">View Details</button>
+                            <button type="button" class="btn-edit">Edit</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </div>
+
+    </div>
+
+    <script src="../JavaScript/registration.js"></script>
+
+</body>
+
+</html>
