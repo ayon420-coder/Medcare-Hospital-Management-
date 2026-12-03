@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>MEDCARE - Doctor Login</title>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="../CSS/login.css">
+    <script src="../JS/login.js" defer></script>
+
+    <link rel="icon" type="image/png" href="../img/icon.png">
+</head>
+
+<body>
+
+    <div class="login-container">
+
+        <div class="login-box">
+
+            <div class="login-header">
+
+                <img src="../img/Logo.png"
+                     alt="MEDCARE Logo"
+                     class="logo">
+
+                <h1>MEDCARE</h1>
+
+                <p>Doctor Dashboard Login</p>
+
+            </div>
+
+
+            
+            <form id="login-form" onsubmit="return loginUser()">
+
+                <h2>Welcome Back!</h2>
+
+                <p class="login-text">Please login to your account</p>
+
+                <!-- Select User Role -->
+
+                <label for="user-role">Login As</label>
+
+                <select id="user-role" required>
+
+                    <option value="">Select Your Role</option>
+                    <option value="doctor">Doctor</option>
+                    <option value="receptionist">Receptionist</option>
+                    <option value="patient">Patient</option>
+
+                </select>
+
+
+                <!-- Email -->
+
+                <label for="doctor-email">Email Address</label>
+
+                <input type="email"
+                    id="doctor-email"
+                    placeholder="Enter your email"
+                    required>
+
+
+                <!-- Password -->
+
+                <label for="doctor-password">Password</label>
+
+                <input type="password"
+                    id="doctor-password"
+                    placeholder="Enter your password"
+                    required>
+
+
+                <button type="submit">Login</button>
+
+                <p id="login-message"></p>
+
+            </form>
+
+
+            <p class="footer-text">
+                © 2026 MEDCARE Hospital Management System
+            </p>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
